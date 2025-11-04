@@ -1,0 +1,8 @@
+terraform.tfvars
+!terraform.tfvars.example
+
+.terraform/
+*.tfstate
+*.tfstate.*
+**.lock.hcl
+.env
